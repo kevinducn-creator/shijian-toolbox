@@ -1,0 +1,18 @@
+<!doctype html><!-- shijian-file-index -->
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer"><title>{{TITLE}}</title>
+<style>
+:root{font:16px/1.55 "Microsoft YaHei UI","PingFang SC",system-ui,sans-serif;color:#213431;background:#f4f5ef}*{box-sizing:border-box}body{max-width:980px;margin:0 auto;padding:4rem 2rem}header{padding:0 0 1.25rem;border-bottom:3px solid #226854}h1{font-size:clamp(1.9rem,5vw,3.5rem);line-height:1.15;letter-spacing:-.045em;margin:0 0 1rem;overflow-wrap:anywhere}p{margin:.45rem 0;white-space:pre-wrap}.stats,small,time{color:#4d665c}.controls{display:flex;align-items:center;gap:1rem;margin:1.8rem 0 1rem}input{flex:1;min-width:8rem;padding:.72rem 1rem;border:1px solid #a3b5aa;border-radius:.25rem;font:inherit;background:white}table{width:100%;border-collapse:collapse;text-align:left;table-layout:fixed}th,td{padding:.85rem 1rem;border-bottom:1px solid #d4ddd6;vertical-align:middle}th{font-size:.85rem;color:#435c52;background:#e6ece4}th:first-child{width:59%}th:nth-child(2){width:14%}td{background:#fff}td:first-child{overflow-wrap:anywhere}a{color:#145a49;font-weight:650;text-underline-offset:3px}a:focus-visible,input:focus-visible{outline:3px solid #c18a31}small{display:block;font-size:.78rem;margin-top:.16rem}#empty{padding:1rem}p:empty{display:none}
+@media(max-width:650px){body{padding:2rem 1rem}th,td{padding:.65rem .45rem}th:first-child{width:57%}th:nth-child(2){width:16%}td:not(:first-child){font-size:.78rem}.controls{flex-wrap:wrap;gap:.5rem}}
+</style></head><body><header><h1>{{TITLE}}</h1><p>{{NOTE}}</p><p class="stats">共 {{COUNT}} 份文件，{{SIZE}}</p></header>
+<div class="controls"><label for="find">查找文件</label><input type="search" id="find" placeholder="输入文件名、扩展名或目录名"><output id="count" aria-live="polite"></output></div>
+<table><thead><tr><th>文件与位置</th><th>大小</th><th>修改时间</th></tr></thead><tbody>{{ROWS}}</tbody></table><p id="empty" hidden>没有匹配的文件。</p>
+<script>
+const field=document.getElementById('find'),rows=Array.from(document.querySelectorAll('tbody tr'));
+const names=rows.map(row=>row.firstElementChild.textContent.toLocaleLowerCase());
+function filter(){const terms=field.value.trim().toLocaleLowerCase().split(/\s+/).filter(Boolean);let seen=0;
+rows.forEach((row,i)=>{const show=terms.every(t=>names[i].includes(t));row.hidden=!show;if(show)seen++});
+document.getElementById('count').textContent=terms.length?seen+' 项匹配':'';
+document.getElementById('empty').hidden=seen>0}
+field.addEventListener('input',filter);document.addEventListener('keydown',e=>{if(e.key==='/'&&document.activeElement!==field){e.preventDefault();field.focus()}});filter();
+</script></body></html>
