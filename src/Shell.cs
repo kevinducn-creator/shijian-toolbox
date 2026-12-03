@@ -395,7 +395,15 @@ namespace Shijian
                 () => new ShrinkPage(),
                 InputKind.Images
             );
-
+            Add(
+                "图片与影音",
+                "长图与拼版",
+                "把聊天截图纵向拼接，或将照片排成网格。",
+                "合成 拼图 联系表 长截图",
+                0xECA5,
+                () => new JoinPage(),
+                InputKind.Images
+            );
 
 
 
