@@ -404,7 +404,15 @@ namespace Shijian
                 () => new JoinPage(),
                 InputKind.Images
             );
-
+            Add(
+                "图片与影音",
+                "截图遮挡与水印",
+                "框住私人信息，给截图和材料加用途水印。",
+                "涂黑 马赛克 打码 隐私",
+                0xE72E,
+                () => new RedactPage(),
+                InputKind.Image
+            );
 
 
 
