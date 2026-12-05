@@ -2,7 +2,7 @@
 
 让日常琐事简单一点。Windows 本地桌面工具箱，每天整理发布一项实用功能。
 
-**发布进度：3 / 48** · 当前版本 `v0.3.0`
+**发布进度：4 / 48** · 当前版本 `v0.4.0`
 
 [下载最新 Windows 程序](https://github.com/kevinducn-creator/shijian-toolbox/releases/latest)
 
@@ -11,6 +11,7 @@
 - [图片瘦身](<docs/图片瘦身.md>)
 - [长图与拼版](<docs/长图与拼版.md>)
 - [截图遮挡与水印](<docs/截图遮挡与水印.md>)
+- [截图提字](<docs/截图提字.md>)
 
 ## 使用
 

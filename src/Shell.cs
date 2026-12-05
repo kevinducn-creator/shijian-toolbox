@@ -413,7 +413,15 @@ namespace Shijian
                 () => new RedactPage(),
                 InputKind.Image
             );
-
+            Add(
+                "图片与影音",
+                "截图提字",
+                "粘贴截图，从图片中识别可复制的文字。",
+                "ocr 识别 提取文字",
+                0xE8A5,
+                () => new OcrPage(),
+                InputKind.Image
+            );
 
 
 
