@@ -422,7 +422,15 @@ namespace Shijian
                 () => new OcrPage(),
                 InputKind.Image
             );
-
+            Add(
+                "图片与影音",
+                "音视频剪转",
+                "裁剪录屏、压缩画面、静音或单独导出声音。",
+                "mp4 mp3 wav aac 剪辑 音轨",
+                0xE714,
+                () => new MediaPage(),
+                InputKind.Media
+            );
 
 
 
