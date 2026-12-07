@@ -1,10 +1,11 @@
 {
-  "released_count": 5,
+  "released_count": 6,
   "released_tools": [
     "图片瘦身",
     "长图与拼版",
     "截图遮挡与水印",
     "截图提字",
-    "音视频剪转"
+    "音视频剪转",
+    "PDF 排页与合并"
   ]
 }

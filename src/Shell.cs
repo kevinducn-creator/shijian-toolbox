@@ -431,7 +431,15 @@ namespace Shijian
                 () => new MediaPage(),
                 InputKind.Media
             );
-
+            Add(
+                "PDF 与材料",
+                "PDF 排页与合并",
+                "合并文档、提取指定页、倒序、旋转页面。",
+                "拆分 分割 文件 合并pdf",
+                0xE8A9,
+                () => new BindPage(),
+                InputKind.Pdfs
+            );
 
 
 
