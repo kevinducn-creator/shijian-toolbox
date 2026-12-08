@@ -2,7 +2,7 @@
 
 让日常琐事简单一点。Windows 本地桌面工具箱，每天整理发布一项实用功能。
 
-**发布进度：6 / 48** · 当前版本 `v0.6.0`
+**发布进度：7 / 48** · 当前版本 `v0.7.0`
 
 [下载最新 Windows 程序](https://github.com/kevinducn-creator/shijian-toolbox/releases/latest)
 
@@ -14,6 +14,7 @@
 - [截图提字](<docs/截图提字.md>)
 - [音视频剪转](<docs/音视频剪转.md>)
 - [PDF 排页与合并](<docs/PDF 排页与合并.md>)
+- [照片成册 PDF](<docs/照片成册 PDF.md>)
 
 ## 使用
 

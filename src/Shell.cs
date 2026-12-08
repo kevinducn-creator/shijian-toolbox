@@ -440,7 +440,15 @@ namespace Shijian
                 () => new BindPage(),
                 InputKind.Pdfs
             );
-
+            Add(
+                "PDF 与材料",
+                "照片成册 PDF",
+                "把发票、照片和笔记按顺序排成一份 PDF。",
+                "图片转pdf 扫描件 报销",
+                0xE8F1,
+                () => new ScanBookPage(),
+                InputKind.Images
+            );
 
 
 
