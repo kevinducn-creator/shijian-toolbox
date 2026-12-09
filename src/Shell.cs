@@ -449,7 +449,15 @@ namespace Shijian
                 () => new ScanBookPage(),
                 InputKind.Images
             );
-
+            Add(
+                "PDF 与材料",
+                "PDF 转图片",
+                "按页码导出 PNG，宽度可以自行指定。",
+                "pdf转png 图片 截图",
+                0xE91B,
+                () => new PdfPage(),
+                InputKind.Pdf
+            );
 
 
 
