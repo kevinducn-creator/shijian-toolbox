@@ -458,7 +458,15 @@ namespace Shijian
                 () => new PdfPage(),
                 InputKind.Pdf
             );
-
+            Add(
+                "文件整理",
+                "资料找句",
+                "按原话寻找文档、幻灯片、笔记里的出处。",
+                "搜索 检索 查找 word ppt txt md",
+                0xE721,
+                () => new SearchPage(),
+                InputKind.Folder
+            );
 
 
 
