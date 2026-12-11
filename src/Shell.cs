@@ -467,7 +467,15 @@ namespace Shijian
                 () => new SearchPage(),
                 InputKind.Folder
             );
-
+            Add(
+                "文件整理",
+                "批量命名",
+                "预览编号、日期与名称替换，导出命名副本。",
+                "重命名 改名 整理",
+                0xE8AC,
+                () => new NamePage(),
+                InputKind.AnyFiles
+            );
 
 
 
