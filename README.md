@@ -2,7 +2,7 @@
 
 让日常琐事简单一点。Windows 本地桌面工具箱，每天整理发布一项实用功能。
 
-**发布进度：10 / 48** · 当前版本 `v0.10.0`
+**发布进度：11 / 48** · 当前版本 `v0.11.0`
 
 [下载最新 Windows 程序](https://github.com/kevinducn-creator/shijian-toolbox/releases/latest)
 
@@ -18,6 +18,7 @@
 - [PDF 转图片](<docs/PDF 转图片.md>)
 - [资料找句](<docs/资料找句.md>)
 - [批量命名](<docs/批量命名.md>)
+- [重复文件](<docs/重复文件.md>)
 
 ## 使用
 

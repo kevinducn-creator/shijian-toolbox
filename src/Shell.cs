@@ -476,7 +476,15 @@ namespace Shijian
                 () => new NamePage(),
                 InputKind.AnyFiles
             );
-
+            Add(
+                "文件整理",
+                "重复文件",
+                "按内容找出重复文件，导出分组清单。",
+                "查重 磁盘 sha256",
+                0xE8C8,
+                () => new DupePage(),
+                InputKind.Folder
+            );
 
 
 
