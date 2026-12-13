@@ -485,7 +485,14 @@ namespace Shijian
                 () => new DupePage(),
                 InputKind.Folder
             );
-
+            Add(
+                "文件整理",
+                "文件夹核对",
+                "查出备份缺少的文件，以及内容有变化的副本。",
+                "比对 同步 对账 增量 备份",
+                0xE8B7,
+                () => new FolderPage()
+            );
 
 
 
