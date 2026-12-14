@@ -493,7 +493,15 @@ namespace Shijian
                 0xE8B7,
                 () => new FolderPage()
             );
-
+            Add(
+                "文件整理",
+                "大文件分卷",
+                "把大文件切成小附件，再完整校验还原。",
+                "拆分 合并 附件 分块",
+                0xE8B0,
+                () => new PartPage(),
+                InputKind.File
+            );
 
 
 

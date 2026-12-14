@@ -2,7 +2,7 @@
 
 让日常琐事简单一点。Windows 本地桌面工具箱，每天整理发布一项实用功能。
 
-**发布进度：12 / 48** · 当前版本 `v0.12.0`
+**发布进度：13 / 48** · 当前版本 `v0.13.0`
 
 [下载最新 Windows 程序](https://github.com/kevinducn-creator/shijian-toolbox/releases/latest)
 
@@ -20,6 +20,7 @@
 - [批量命名](<docs/批量命名.md>)
 - [重复文件](<docs/重复文件.md>)
 - [文件夹核对](<docs/文件夹核对.md>)
+- [大文件分卷](<docs/大文件分卷.md>)
 
 ## 使用
 
