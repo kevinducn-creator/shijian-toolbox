@@ -502,7 +502,14 @@ namespace Shijian
                 () => new PartPage(),
                 InputKind.File
             );
-
+            Add(
+                "文字与效率",
+                "常用短语",
+                "保存常用回复，按变量填写称呼和日期。",
+                "话术 模板 剪贴板 快捷回复",
+                0xE8BD,
+                () => new PhrasePage()
+            );
 
 
 
