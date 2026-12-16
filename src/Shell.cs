@@ -510,7 +510,14 @@ namespace Shijian
                 0xE8BD,
                 () => new PhrasePage()
             );
-
+            Add(
+                "文字与效率",
+                "文本清理",
+                "去空行、去重、统一空白和全半角。",
+                "清洗 去重 排版 文本",
+                0xE8AB,
+                () => new CleanPage()
+            );
 
 
 

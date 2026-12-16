@@ -2,7 +2,7 @@
 
 让日常琐事简单一点。Windows 本地桌面工具箱，每天整理发布一项实用功能。
 
-**发布进度：14 / 48** · 当前版本 `v0.14.0`
+**发布进度：15 / 48** · 当前版本 `v0.15.0`
 
 [下载最新 Windows 程序](https://github.com/kevinducn-creator/shijian-toolbox/releases/latest)
 
@@ -22,6 +22,7 @@
 - [文件夹核对](<docs/文件夹核对.md>)
 - [大文件分卷](<docs/大文件分卷.md>)
 - [常用短语](<docs/常用短语.md>)
+- [文本清理](<docs/文本清理.md>)
 
 ## 使用
 
