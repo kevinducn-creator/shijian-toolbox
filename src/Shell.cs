@@ -518,7 +518,14 @@ namespace Shijian
                 0xE8AB,
                 () => new CleanPage()
             );
-
+            Add(
+                "文字与效率",
+                "版本对照",
+                "查看两版文字中新增、删除和改写的行。",
+                "diff 比较 对比 差异",
+                0xE8EF,
+                () => new DiffPage()
+            );
 
 
 
