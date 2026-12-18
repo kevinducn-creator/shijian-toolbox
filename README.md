@@ -2,7 +2,7 @@
 
 让日常琐事简单一点。Windows 本地桌面工具箱，每天整理发布一项实用功能。
 
-**发布进度：16 / 48** · 当前版本 `v0.16.0`
+**发布进度：17 / 48** · 当前版本 `v0.17.0`
 
 [下载最新 Windows 程序](https://github.com/kevinducn-creator/shijian-toolbox/releases/latest)
 
@@ -24,6 +24,7 @@
 - [常用短语](<docs/常用短语.md>)
 - [文本清理](<docs/文本清理.md>)
 - [版本对照](<docs/版本对照.md>)
+- [专注计时](<docs/专注计时.md>)
 
 ## 使用
 

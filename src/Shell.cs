@@ -526,7 +526,14 @@ namespace Shijian
                 0xE8EF,
                 () => new DiffPage()
             );
-
+            Add(
+                "文字与效率",
+                "专注计时",
+                "按事项计时，暂停、接着做，回看完成记录。",
+                "番茄钟 倒计时 工作 休息",
+                0xE916,
+                () => new FocusPage()
+            );
 
 
 
