@@ -534,7 +534,14 @@ namespace Shijian
                 0xE916,
                 () => new FocusPage()
             );
-
+            Add(
+                "日常生活",
+                "二维码互传",
+                "向手机传文字、网址和入网码，也能识别码图。",
+                "qr wifi 扫码 条码 二维码",
+                0xED14,
+                () => new CodePage()
+            );
 
 
             RegisterMore();
