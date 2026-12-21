@@ -542,7 +542,14 @@ namespace Shijian
                 0xED14,
                 () => new CodePage()
             );
-
+            Add(
+                "日常生活",
+                "多人分账",
+                "按每笔参与人分摊，算出谁该转给谁。",
+                "aa 聚餐 旅行 账单 垫付",
+                0xE8C7,
+                () => new SplitPage()
+            );
 
             RegisterMore();
         }
