@@ -550,7 +550,14 @@ namespace Shijian
                 0xE8C7,
                 () => new SplitPage()
             );
-
+            Add(
+                "日常生活",
+                "到期清单",
+                "管理续费、保修和归还日期，可导出日历。",
+                "ics 提醒 订阅 到期 续费",
+                0xE787,
+                () => new DuePage()
+            );
             RegisterMore();
         }
 
