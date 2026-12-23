@@ -2,7 +2,7 @@
 
 让日常琐事简单一点。Windows 本地桌面工具箱，每天整理发布一项实用功能。
 
-**发布进度：20 / 48** · 当前版本 `v0.20.0`
+**发布进度：21 / 48** · 当前版本 `v0.21.0`
 
 [下载最新 Windows 程序](https://github.com/kevinducn-creator/shijian-toolbox/releases/latest)
 
@@ -28,6 +28,7 @@
 - [二维码互传](<docs/二维码互传.md>)
 - [多人分账](<docs/多人分账.md>)
 - [到期清单](<docs/到期清单.md>)
+- [纸张拍照扶正](<docs/纸张拍照扶正.md>)
 
 ## 使用
 

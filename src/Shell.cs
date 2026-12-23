@@ -563,7 +563,15 @@ namespace Shijian
 
         void RegisterMore()
         {
-
+            Add(
+                "PDF 与材料",
+                "纸张拍照扶正",
+                "拖动四角，把斜拍的票据、笔记变成平直的扫描图。",
+                "扫描件 裁剪 透视 扶正 文档 黑白",
+                0xE8B9,
+                () => new DeskScanPage(),
+                InputKind.Image
+            );
 
 
 
