@@ -572,7 +572,14 @@ namespace Shijian
                 () => new DeskScanPage(),
                 InputKind.Image
             );
-
+            Add(
+                "日常生活",
+                "出发与返程清单",
+                "出发时装包，返程时只核对需要带回的物品。",
+                "行李 旅行 出差 打包 打印 清点 行李单",
+                0xE821,
+                () => new PackingPage()
+            );
 
 
 
