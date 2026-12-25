@@ -580,7 +580,14 @@ namespace Shijian
                 0xE821,
                 () => new PackingPage()
             );
-
+            Add(
+                "文字与效率",
+                "工作流水与周报",
+                "记录项目进展与用时，把本周工作整理成周报。",
+                "工作日志 工时 总结 复盘 周报 待办",
+                0xE9D2,
+                () => new WeeklyPage()
+            );
 
 
 
