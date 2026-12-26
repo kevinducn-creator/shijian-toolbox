@@ -588,7 +588,15 @@ namespace Shijian
                 0xE9D2,
                 () => new WeeklyPage()
             );
-
+            Add(
+                "图片与影音",
+                "图片改动对照",
+                "滑动对照两版截图，逐像素标出变化范围。",
+                "设计 比较 界面 像素 找不同 diff 前后",
+                0xE8B7,
+                () => new ImageComparePage(),
+                InputKind.ImagePair
+            );
 
 
 
