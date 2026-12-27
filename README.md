@@ -2,7 +2,7 @@
 
 让日常琐事简单一点。Windows 本地桌面工具箱，每天整理发布一项实用功能。
 
-**发布进度：24 / 48** · 当前版本 `v0.24.0`
+**发布进度：25 / 48** · 当前版本 `v0.25.0`
 
 [下载最新 Windows 程序](https://github.com/kevinducn-creator/shijian-toolbox/releases/latest)
 
@@ -32,6 +32,7 @@
 - [出发与返程清单](<docs/出发与返程清单.md>)
 - [工作流水与周报](<docs/工作流水与周报.md>)
 - [图片改动对照](<docs/图片改动对照.md>)
+- [资料交接包](<docs/资料交接包.md>)
 
 ## 使用
 

@@ -597,7 +597,15 @@ namespace Shijian
                 () => new ImageComparePage(),
                 InputKind.ImagePair
             );
-
+            Add(
+                "文件整理",
+                "资料交接包",
+                "把选定文件和一份可搜索的目录一起交给同事。",
+                "索引 html zip 交付 项目 资料 打包",
+                0xE8B7,
+                () => new ParcelPage(),
+                InputKind.Folder
+            );
 
 
 
