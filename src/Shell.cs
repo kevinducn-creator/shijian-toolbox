@@ -606,7 +606,14 @@ namespace Shijian
                 () => new ParcelPage(),
                 InputKind.Folder
             );
-
+            Add(
+                "文字与效率",
+                "随手写草稿",
+                "自动保存写作、提示词和临时想法，随时找回旧版本。",
+                "笔记 草稿箱 备忘 文本 markdown 保存",
+                0xE8A5,
+                () => new DraftPage()
+            );
 
 
 
