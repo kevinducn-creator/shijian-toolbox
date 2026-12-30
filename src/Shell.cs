@@ -622,7 +622,15 @@ namespace Shijian
                 0xE72E,
                 () => new MaskPage()
             );
-
+            Add(
+                "文件整理",
+                "照片日期归档",
+                "读取拍摄日期和文件名，把照片复制到年月目录。",
+                "相机 相册 手机 exif 整理 分类",
+                0xE8B7,
+                () => new AlbumPage(),
+                InputKind.Folder
+            );
 
 
 
