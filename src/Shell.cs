@@ -631,7 +631,15 @@ namespace Shijian
                 () => new AlbumPage(),
                 InputKind.Folder
             );
-
+            Add(
+                "图片与影音",
+                "字幕校时",
+                "整体平移字幕或用两处锚点校正时间漂移。",
+                "srt vtt 视频 字幕延迟 双锚点",
+                0xE7F0,
+                () => new SubtitlePage(),
+                InputKind.Subtitle
+            );
 
 
 
