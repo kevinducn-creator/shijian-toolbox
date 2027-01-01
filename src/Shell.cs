@@ -640,7 +640,14 @@ namespace Shijian
                 () => new SubtitlePage(),
                 InputKind.Subtitle
             );
-
+            Add(
+                "文字与效率",
+                "文字分享卡",
+                "将笔记和公告排成可分享的长图或分页卡片。",
+                "朋友圈 海报 长图 摘录 配图 分享文字",
+                0xE8A4,
+                () => new CardPage()
+            );
 
 
 

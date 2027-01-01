@@ -2,7 +2,7 @@
 
 让日常琐事简单一点。Windows 本地桌面工具箱，每天整理发布一项实用功能。
 
-**发布进度：29 / 48** · 当前版本 `v0.29.0`
+**发布进度：30 / 48** · 当前版本 `v0.30.0`
 
 [下载最新 Windows 程序](https://github.com/kevinducn-creator/shijian-toolbox/releases/latest)
 
@@ -37,6 +37,7 @@
 - [聊天文字脱敏](<docs/聊天文字脱敏.md>)
 - [照片日期归档](<docs/照片日期归档.md>)
 - [字幕校时](<docs/字幕校时.md>)
+- [文字分享卡](<docs/文字分享卡.md>)
 
 ## 使用
 
